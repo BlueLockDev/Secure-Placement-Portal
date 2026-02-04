@@ -1,0 +1,22 @@
+{
+  "name": "placement-portal",
+  "version": "1.0.0",
+  "description": "Secure Placement Portal - Frontend + Backend",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd project && npm run dev",
+    "build": "cd project && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "start": "cd backend && npm run start",
+    "install:all": "npm install && cd backend && npm install && cd ../project && npm install",
+    "lint": "cd project && npm run lint"
+  },
+  "keywords": ["placement", "portal", "security", "recruitment"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
